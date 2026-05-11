@@ -22,7 +22,7 @@ Net after ~3% fees:  $0.13 (15%)
 ## Setup
 
 ```bash
-git clone https://github.com/yourusername/prediction-arb.git
+git clone https://github.com/daniel-wzy/prediction-arb.git
 cd prediction-arb
 
 python3 -m venv venv
